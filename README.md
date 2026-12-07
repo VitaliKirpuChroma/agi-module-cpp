@@ -1,4 +1,23 @@
-# My module
+<p align="center">
+  <a href="https://www.sinnon.net"><img src=".github/logo.svg" width="84" height="84" alt="SINNON.NET AGI"></a>
+</p>
+
+<h1 align="center">My module</h1>
+
+<p align="center"><b>Give your AGI new abilities in C++17: fast, native, built with CMake. Write a tool, and the agent can use it.</b></p>
+
+<p align="center">
+  <a href="../../actions/workflows/ci.yml"><img src="../../actions/workflows/ci.yml/badge.svg" alt="Tests"></a>
+  <img src="https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white" alt="C++">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
+  <a href="https://www.sinnon.net"><img src="https://img.shields.io/badge/for-SINNON.NET%20AGI-1f5fbf" alt="For SINNON.NET AGI"></a>
+</p>
+
+<p align="center">
+  <a href="https://www.sinnon.net"><b>sinnon.net</b></a> ·
+  <a href="../../issues/new?template=request.yml">Request a module or a feature</a> ·
+  <a href="../../issues/new?template=problem.yml">Something does not work</a>
+</p>
 
 A custom module for SINNON.NET AGI in C++17, with
 [cpp-httplib](https://github.com/yhirose/cpp-httplib) and
@@ -155,3 +174,11 @@ The whole contract: [SINNON.NET AGI module docs](https://github.com/VitaliKirpuC
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+## Requests and help
+
+- A module you wish your AGI had, or something this one should do:
+  [request it](../../issues/new?template=request.yml).
+- Something does not work: [tell us](../../issues/new?template=problem.yml),
+  with what `agi module check` says.
+- SINNON.NET AGI itself: [sinnon.net](https://www.sinnon.net).
