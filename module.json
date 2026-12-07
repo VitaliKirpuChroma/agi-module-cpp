@@ -1,0 +1,15 @@
+{
+  "manifest": 1,
+  "id": "my-module",
+  "name": "My module",
+  "version": "0.1.0",
+  "description": "A custom module in C++17 (cpp-httplib and nlohmann/json, fetched by CMake): tells the time and keeps notes.",
+  "author": "",
+  "license": "MIT",
+  "setup": [
+    ["cmake", "-B", "build", "-DCMAKE_BUILD_TYPE=Release", "-DAGIMODULE_TESTS=OFF"],
+    ["cmake", "--build", "build", "--config", "Release"]
+  ],
+  "run": ["bin/agimodule"],
+  "needs": ["cmake"]
+}
