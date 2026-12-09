@@ -92,7 +92,7 @@ picks the real ones, so tests can give fakes.
      std::string description() const override { return "The weather in a city today."; }
      json inputSchema() const override {
        return {{"type", "object"},
-               {"properties", {{"city", {{"type", "string"}}}}},
+               {"properties", {{"city", {{"type", "string"}, {"description", "the city, like Helsinki"}}}}},
                {"required", json::array({"city"})}};
      }
      bool readOnly() const override { return true; }

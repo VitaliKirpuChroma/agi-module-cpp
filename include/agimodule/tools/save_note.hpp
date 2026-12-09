@@ -18,7 +18,7 @@ class SaveNote : public Tool {
   std::string description() const override { return "Keep a short note in this module's notes."; }
   json inputSchema() const override {
     return {{"type", "object"},
-            {"properties", {{"text", {{"type", "string"}}}}},
+            {"properties", {{"text", {{"type", "string"}, {"description", "the note, one or two sentences"}}}}},
             {"required", json::array({"text"})}};
   }
   bool readOnly() const override { return false; }
